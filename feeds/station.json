@@ -1,0 +1,96 @@
+[
+  {
+    "at": 4,
+    "seen": 4,
+    "kind": "request",
+    "record": {
+      "job": "j-13",
+      "person": "lab-wang",
+      "project": "ray",
+      "account": "grant-a",
+      "reserve": 90
+    },
+    "cursor": 1
+  },
+  {
+    "at": 8,
+    "seen": 8,
+    "kind": "requested",
+    "record": {
+      "job": "j-13",
+      "attempt": "t1",
+      "execution": "work-9",
+      "instance": "node-7a",
+      "station": "west"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 13,
+    "seen": 29,
+    "kind": "started",
+    "record": {
+      "job": "j-13",
+      "attempt": "t1",
+      "execution": "work-9",
+      "instance": "node-7a",
+      "station": "west"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 35,
+    "seen": 35,
+    "kind": "partial",
+    "record": {
+      "execution": "work-9",
+      "station": "west",
+      "start_s": 13,
+      "end_s": 25,
+      "revision": 1,
+      "units": 55
+    },
+    "cursor": 4
+  },
+  {
+    "at": 39,
+    "seen": 39,
+    "kind": "partial",
+    "record": {
+      "execution": "work-9",
+      "station": "west",
+      "start_s": 13,
+      "end_s": 25,
+      "revision": 2,
+      "units": 51
+    },
+    "cursor": 5
+  },
+  {
+    "at": 42,
+    "seen": 42,
+    "kind": "stopped",
+    "record": {
+      "job": "j-13",
+      "attempt": "t1",
+      "execution": "work-9",
+      "instance": "node-7a",
+      "station": "west"
+    },
+    "cursor": 6
+  },
+  {
+    "at": 47,
+    "seen": 47,
+    "kind": "cumulative",
+    "record": {
+      "execution": "work-9",
+      "station": "west",
+      "start_s": 13,
+      "end_s": 42,
+      "revision": 3,
+      "units": 77
+    },
+    "cursor": 7
+  }
+]

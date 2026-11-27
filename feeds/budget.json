@@ -1,0 +1,61 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "balance",
+    "record": {
+      "project": "ray",
+      "account": "common",
+      "remaining": 100
+    },
+    "cursor": 1
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "balance",
+    "record": {
+      "project": "ray",
+      "account": "grant-a",
+      "agreement": "collab-1",
+      "remaining": 120
+    },
+    "cursor": 2
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "balance",
+    "record": {
+      "project": "ray",
+      "account": "grant-b",
+      "agreement": "collab-2",
+      "remaining": 140
+    },
+    "cursor": 3
+  },
+  {
+    "at": 20,
+    "seen": 20,
+    "kind": "stop-new",
+    "record": {
+      "project": "ray",
+      "account": "grant-a",
+      "replacement": "grant-b"
+    },
+    "cursor": 4
+  },
+  {
+    "at": 24,
+    "seen": 24,
+    "kind": "request",
+    "record": {
+      "job": "j-19",
+      "person": "lab-chen",
+      "project": "ray",
+      "account": "grant-b",
+      "reserve": 80
+    },
+    "cursor": 5
+  }
+]

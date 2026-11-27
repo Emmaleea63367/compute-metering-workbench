@@ -1,0 +1,68 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "authority",
+    "record": {
+      "person": "lab-wang",
+      "project": "ray",
+      "accounts": [
+        "common",
+        "grant-a"
+      ],
+      "station": "west"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "authority",
+    "record": {
+      "person": "lab-chen",
+      "project": "ray",
+      "accounts": [
+        "grant-b"
+      ],
+      "station": "east"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 1,
+    "seen": 1,
+    "kind": "attestation",
+    "record": {
+      "station": "west",
+      "node": "node-7",
+      "instance": "node-7a",
+      "epoch": "w1",
+      "kind": "energy"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 1,
+    "seen": 1,
+    "kind": "attestation",
+    "record": {
+      "station": "east",
+      "node": "node-7",
+      "instance": "node-7b",
+      "epoch": "e1",
+      "kind": "energy"
+    },
+    "cursor": 4
+  },
+  {
+    "at": 23,
+    "seen": 23,
+    "kind": "suspension",
+    "record": {
+      "instance": "node-7a",
+      "epoch": "w1",
+      "effective": 21
+    },
+    "cursor": 5
+  }
+]
